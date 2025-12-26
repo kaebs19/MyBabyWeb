@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Sources - My Baby</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+
+        h3 {
+            color: #555;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin: 15px 0 15px 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .source-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .source-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .source-card h3 {
+            color: #667eea;
+            margin-top: 0;
+        }
+
+        .source-card a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .source-card a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+        }
+
+        .warning {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .back-link:hover {
+            transform: translateY(-3px);
+        }
+
+        .category {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🏥</div>
+            <h1>Medical Sources</h1>
+            <p class="subtitle">Trusted medical sources used in the app</p>
+        </div>
+
+        <div class="warning">
+            <p><strong>⚠️ Important Notice:</strong></p>
+            <p>Information provided in the app is for educational purposes only and is NOT a substitute for professional medical advice. Always consult a pediatrician before making any health decisions.</p>
+        </div>
+
+        <h2>📚 International Health Organizations</h2>
+
+        <div class="source-card">
+            <span class="category">Global Organization</span>
+            <h3>World Health Organization (WHO)</h3>
+            <p><strong>Description:</strong> The world's leading public health organization, providing reliable guidelines on child health and vaccinations.</p>
+            <p><strong>Areas:</strong> Vaccinations, nutrition, growth, public health</p>
+            <p><strong>Website:</strong> <a href="https://www.who.int" target="_blank">www.who.int</a></p>
+        </div>
+
+        <div class="source-card">
+            <span class="category">US Organization</span>
+            <h3>American Academy of Pediatrics (AAP)</h3>
+            <p><strong>Description:</strong> Leading medical organization specializing in children's health, providing global standards for healthcare.</p>
+            <p><strong>Areas:</strong> Developmental milestones, feeding, sleep, safety</p>
+            <p><strong>Website:</strong> <a href="https://www.aap.org" target="_blank">www.aap.org</a></p>
+            <p><strong>Parents Site:</strong> <a href="https://www.healthychildren.org" target="_blank">www.healthychildren.org</a></p>
+        </div>
+
+        <div class="source-card">
+            <span class="category">US Organization</span>
+            <h3>Centers for Disease Control and Prevention (CDC)</h3>
+            <p><strong>Description:</strong> US health agency providing accurate information on vaccinations and developmental milestones.</p>
+            <p><strong>Areas:</strong> Vaccination schedules, developmental milestones, disease prevention</p>
+            <p><strong>Website:</strong> <a href="https://www.cdc.gov" target="_blank">www.cdc.gov</a></p>
+        </div>
+
+        <h2>🇸🇦 Saudi Health Authorities</h2>
+
+        <div class="source-card">
+            <span class="category">Saudi Ministry</span>
+            <h3>Saudi Ministry of Health</h3>
+            <p><strong>Description:</strong> Official health reference in Saudi Arabia, providing locally approved vaccination schedules.</p>
+            <p><strong>Areas:</strong> Mandatory vaccinations, local health guidelines</p>
+            <p><strong>Website:</strong> <a href="https://www.moh.gov.sa" target="_blank">www.moh.gov.sa</a></p>
+            <p><strong>Seha App:</strong> Official Ministry of Health app</p>
+        </div>
+
+        <h2>👶 Growth and Development Milestones</h2>
+
+        <div class="highlight">
+            <p>Growth milestones used in the app are based on:</p>
+            <ul>
+                <li><strong>WHO Growth Standards:</strong> International growth standards</li>
+                <li><strong>CDC Developmental Milestones:</strong> Motor and cognitive development milestones</li>
+                <li><strong>AAP Guidelines:</strong> American pediatric guidelines</li>
+            </ul>
+        </div>
+
+        <div class="source-card">
+            <span class="category">Scientific Reference</span>
+            <h3>WHO Growth Standards</h3>
+            <p><strong>Description:</strong> Standard growth charts for children from birth to 5 years.</p>
+            <p><strong>Standards:</strong> Weight, height, head circumference</p>
+            <p><strong>Website:</strong> <a href="https://www.who.int/tools/child-growth-standards" target="_blank">who.int/child-growth-standards</a></p>
+        </div>
+
+        <div class="source-card">
+            <span class="category">Scientific Reference</span>
+            <h3>CDC Developmental Milestones</h3>
+            <p><strong>Description:</strong> Detailed lists of motor, cognitive, and social development milestones.</p>
+            <p><strong>Areas:</strong> Movement, language, cognition, social skills</p>
+            <p><strong>Website:</strong> <a href="https://www.cdc.gov/ncbddd/actearly/milestones/index.html" target="_blank">cdc.gov/milestones</a></p>
+        </div>
+
+        <h2>💉 Vaccinations</h2>
+
+        <div class="source-card">
+            <span class="category">Vaccination Schedule</span>
+            <h3>Saudi National Immunization Schedule</h3>
+            <p><strong>Description:</strong> Vaccination schedule approved by Saudi Ministry of Health.</p>
+            <p><strong>Vaccines:</strong> BCG, Hepatitis B, DTP, Polio, MMR, and others</p>
+            <p><strong>Source:</strong> Saudi Ministry of Health</p>
+        </div>
+
+        <div class="source-card">
+            <span class="category">Global Reference</span>
+            <h3>WHO Immunization Schedules</h3>
+            <p><strong>Description:</strong> Globally recommended vaccination schedules.</p>
+            <p><strong>Website:</strong> <a href="https://www.who.int/teams/immunization-vaccines-and-biologicals" target="_blank">who.int/immunization</a></p>
+        </div>
+
+        <h2>🍼 Feeding and Nutrition</h2>
+
+        <div class="source-card">
+            <span class="category">Infant Nutrition</span>
+            <h3>Breastfeeding Guidelines - WHO & AAP</h3>
+            <p><strong>Description:</strong> Breastfeeding and formula feeding recommendations.</p>
+            <p><strong>Recommendations:</strong></p>
+            <ul>
+                <li>Exclusive breastfeeding for 6 months (WHO)</li>
+                <li>Introduction of solid foods after 6 months</li>
+                <li>Continue breastfeeding up to 2 years or beyond</li>
+            </ul>
+        </div>
+
+        <h2>😴 Sleep</h2>
+
+        <div class="source-card">
+            <span class="category">Infant Sleep</span>
+            <h3>Safe Sleep Guidelines - AAP</h3>
+            <p><strong>Description:</strong> Latest recommendations for safe infant sleep.</p>
+            <p><strong>Key Recommendations:</strong></p>
+            <ul>
+                <li>Always sleep on back</li>
+                <li>Firm, flat sleep surface</li>
+                <li>No blankets or toys in crib</li>
+                <li>Room sharing (not bed sharing)</li>
+            </ul>
+        </div>
+
+        <h2>📖 Additional References</h2>
+
+        <div class="source-card">
+            <span class="category">Pediatric Medicine</span>
+            <h3>Nelson Textbook of Pediatrics</h3>
+            <p><strong>Description:</strong> Comprehensive medical reference in pediatrics.</p>
+            <p><strong>Use:</strong> General medical information</p>
+        </div>
+
+        <div class="source-card">
+            <span class="category">Scientific Research</span>
+            <h3>PubMed / MEDLINE</h3>
+            <p><strong>Description:</strong> Database of peer-reviewed medical research.</p>
+            <p><strong>Website:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank">pubmed.ncbi.nlm.nih.gov</a></p>
+        </div>
+
+        <h2>⚠️ Disclaimer</h2>
+        
+        <div class="warning">
+            <p><strong>Information provided in the app:</strong></p>
+            <ul>
+                <li>Compiled from trusted medical sources</li>
+                <li>For educational and informational purposes only</li>
+                <li>Not considered personal medical advice</li>
+                <li>Does not replace consultation with a specialist</li>
+                <li>May vary based on individual child's condition</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Always consult a pediatrician before making any health decisions!</strong></p>
+        </div>
+
+        <h2>📞 Emergency Number</h2>
+        <div class="highlight">
+            <p style="font-size: 1.2em; text-align: center;"><strong>In medical emergencies:</strong></p>
+            <p style="font-size: 1.5em; text-align: center; color: #dc3545;"><strong>997</strong> (Ambulance - Saudi Arabia)</p>
+            <p style="text-align: center; margin-top: 10px;">Or contact nearest hospital immediately</p>
+        </div>
+
+        <h2>📚 Updates</h2>
+        <p>We regularly update medical information based on:</p>
+        <ul>
+            <li>Latest guidelines from health organizations</li>
+            <li>Recent scientific research</li>
+            <li>Local recommendations from Ministry of Health</li>
+        </ul>
+        <p><strong>Last Review:</strong> December 2024</p>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; padding-top: 30px; border-top: 2px solid #eee; color: #999;">
+            <p>© 2025 My Baby - طفلي. All rights reserved.</p>
+            <p style="margin-top: 10px;">Made with ❤️ in Riyadh</p>
+        </div>
+    </div>
+</body>
+</html>

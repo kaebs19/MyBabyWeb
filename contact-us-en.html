@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - My Baby</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .contact-card h3 {
+            margin: 0 0 20px 0;
+            font-size: 1.5em;
+        }
+
+        .contact-method {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-method:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .contact-method .icon {
+            font-size: 2.5em;
+            min-width: 60px;
+        }
+
+        .contact-method .details {
+            text-align: left;
+            flex: 1;
+        }
+
+        .contact-method h4 {
+            margin: 0 0 5px 0;
+            color: #667eea;
+        }
+
+        .contact-method a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-method a:hover {
+            text-decoration: underline;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-box h3 {
+            color: #667eea;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            margin: 10px 0 10px 30px;
+        }
+
+        .info-box li {
+            margin-bottom: 8px;
+        }
+
+        .faq {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .faq h4 {
+            color: #667eea;
+            margin: 0 0 10px 0;
+        }
+
+        .faq p {
+            margin: 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .back-link:hover {
+            transform: translateY(-3px);
+        }
+
+        .highlight {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+
+            .contact-method {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-method .details {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">💬</div>
+            <h1>Contact Us</h1>
+            <p class="subtitle">We're here to help! Reach out anytime</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Contact Methods</h3>
+            
+            <div class="contact-method">
+                <div class="icon">📧</div>
+                <div class="details">
+                    <h4>Email</h4>
+                    <a href="mailto:karbs19@gmail.com">karbs19@gmail.com</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        Response within 24-48 hours
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-method">
+                <div class="icon">🐦</div>
+                <div class="details">
+                    <h4>Twitter / X</h4>
+                    <a href="https://x.com/B_c_Arab" target="_blank">@B_c_Arab</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        Follow us for updates
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-method">
+                <div class="icon">📸</div>
+                <div class="details">
+                    <h4>Instagram</h4>
+                    <a href="https://www.instagram.com/hala.chat/" target="_blank">@hala.chat</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        Share your experience with the app
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2>📍 App Information</h2>
+        <div class="info-box">
+            <h3>My Baby - طفلي</h3>
+            <p><strong>📱 App:</strong> iOS app for baby growth & development tracking</p>
+            <p><strong>🏢 Location:</strong> Riyadh, Saudi Arabia</p>
+            <p><strong>🌐 Languages:</strong> Arabic | English</p>
+            <p><strong>💻 Platform:</strong> iOS 16.0 or later</p>
+        </div>
+
+        <h2>💡 How Can We Help?</h2>
+        
+        <div class="info-box">
+            <h3>You can contact us about:</h3>
+            <ul>
+                <li>Technical support and troubleshooting</li>
+                <li>Questions about using the app</li>
+                <li>Subscription and payment inquiries</li>
+                <li>New feature requests</li>
+                <li>Bug reports and issues</li>
+                <li>Suggestions for improvement</li>
+                <li>Partnerships and collaboration</li>
+                <li>Privacy policy questions</li>
+            </ul>
+        </div>
+
+        <h2>❓ Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <h4>How can I recover my data?</h4>
+            <p>You can export your data from Settings → Data → Export Data. If you're having issues, contact us via email.</p>
+        </div>
+
+        <div class="faq">
+            <h4>How do I cancel my Premium subscription?</h4>
+            <p>You can cancel from Settings → Apple ID → Subscriptions → My Baby → Cancel Subscription. Or see <a href="https://support.apple.com/en-us/HT202039" target="_blank">Apple's guide</a>.</p>
+        </div>
+
+        <div class="faq">
+            <h4>Is my data safe?</h4>
+            <p>Yes! All data is stored locally on your device and encrypted. See our <a href="privacy-policy-en.html">Privacy Policy</a> for details.</p>
+        </div>
+
+        <div class="faq">
+            <h4>How do I update the app?</h4>
+            <p>Open App Store → Your Account → Updates → My Baby → Update. Or enable automatic updates in device settings.</p>
+        </div>
+
+        <div class="faq">
+            <h4>The app isn't working properly, what should I do?</h4>
+            <p>Try: (1) Restart the app (2) Restart your device (3) Ensure the app is updated to the latest version. If the problem persists, email us with a description of the issue.</p>
+        </div>
+
+        <h2>📨 Tips for Effective Communication</h2>
+        <div class="info-box">
+            <p>When contacting us, please include:</p>
+            <ul>
+                <li>Clear description of the problem or inquiry</li>
+                <li>App version (found in Settings)</li>
+                <li>Your device type and iOS version</li>
+                <li>Screenshots if the issue is visual</li>
+                <li>Steps to reproduce the problem if possible</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>💡 This helps us assist you faster and better!</strong></p>
+        </div>
+
+        <h2>⏰ Response Times</h2>
+        <div class="info-box">
+            <p>We strive to respond to all inquiries as quickly as possible:</p>
+            <ul>
+                <li><strong>Email:</strong> Usually within 24-48 hours</li>
+                <li><strong>Social Media:</strong> Within 1-2 business days</li>
+                <li><strong>Priority:</strong> Critical issues and technical support</li>
+            </ul>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #666;">
+                ⚠️ Note: We're a small team, we appreciate your patience!
+            </p>
+        </div>
+
+        <h2>💝 Share Your Feedback</h2>
+        <div class="highlight">
+            <p><strong>Enjoying the app?</strong></p>
+            <p style="margin: 15px 0;">We'd love to hear from you! Your feedback helps us improve continuously.</p>
+            <p><strong>Rate the app on App Store ⭐️⭐️⭐️⭐️⭐️</strong></p>
+            <p style="margin-top: 15px; font-size: 0.9em;">
+                Or share your suggestions via email
+            </p>
+        </div>
+
+        <h2>🤝 Partnerships & Collaboration</h2>
+        <div class="info-box">
+            <p>We welcome collaboration opportunities with:</p>
+            <ul>
+                <li>Healthcare and medical institutions</li>
+                <li>Clinics and childcare centers</li>
+                <li>Baby product companies</li>
+                <li>Parenting influencers</li>
+            </ul>
+            <p style="margin-top: 15px;">
+                For partnership inquiries: <a href="mailto:karbs19@gmail.com">karbs19@gmail.com</a>
+            </p>
+        </div>
+
+        <h2>📢 Stay Updated</h2>
+        <div class="info-box">
+            <h3>Follow us for:</h3>
+            <ul>
+                <li>Latest features and updates</li>
+                <li>Tips and guides on using the app</li>
+                <li>Useful medical information</li>
+                <li>Special offers for subscribers</li>
+                <li>Contests and giveaways</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <p style="font-size: 1.3em; color: #667eea; margin-bottom: 15px;">
+                <strong>Thank you for using My Baby!</strong>
+            </p>
+            <p>We're here to make your parenting journey easier and more beautiful ❤️</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; padding-top: 30px; border-top: 2px solid #eee; color: #999;">
+            <p>© 2025 My Baby - طفلي. All rights reserved.</p>
+            <p style="margin-top: 10px;">Made with ❤️ in Riyadh</p>
+        </div>
+    </div>
+</body>
+</html>

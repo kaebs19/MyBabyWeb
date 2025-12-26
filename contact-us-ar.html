@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - طفلي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            border-right: 4px solid #667eea;
+            padding-right: 15px;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .contact-card h3 {
+            margin: 0 0 20px 0;
+            font-size: 1.5em;
+        }
+
+        .contact-method {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-method:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .contact-method .icon {
+            font-size: 2.5em;
+            min-width: 60px;
+        }
+
+        .contact-method .details {
+            text-align: right;
+            flex: 1;
+        }
+
+        .contact-method h4 {
+            margin: 0 0 5px 0;
+            color: #667eea;
+        }
+
+        .contact-method a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-method a:hover {
+            text-decoration: underline;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-right: 4px solid #667eea;
+        }
+
+        .info-box h3 {
+            color: #667eea;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            margin: 10px 0 10px 30px;
+        }
+
+        .info-box li {
+            margin-bottom: 8px;
+        }
+
+        .faq {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .faq h4 {
+            color: #667eea;
+            margin: 0 0 10px 0;
+        }
+
+        .faq p {
+            margin: 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .back-link:hover {
+            transform: translateY(-3px);
+        }
+
+        .highlight {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+
+            .contact-method {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-method .details {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">💬</div>
+            <h1>اتصل بنا</h1>
+            <p class="subtitle">نحن هنا للمساعدة! تواصل معنا في أي وقت</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>طرق التواصل</h3>
+            
+            <div class="contact-method">
+                <div class="icon">📧</div>
+                <div class="details">
+                    <h4>البريد الإلكتروني</h4>
+                    <a href="mailto:karbs19@gmail.com">karbs19@gmail.com</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        الرد خلال 24-48 ساعة
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-method">
+                <div class="icon">🐦</div>
+                <div class="details">
+                    <h4>Twitter / X</h4>
+                    <a href="https://x.com/B_c_Arab" target="_blank">@B_c_Arab</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        تابعنا للحصول على التحديثات
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-method">
+                <div class="icon">📸</div>
+                <div class="details">
+                    <h4>Instagram</h4>
+                    <a href="https://www.instagram.com/hala.chat/" target="_blank">@hala.chat</a>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 5px;">
+                        شاركنا تجربتك مع التطبيق
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2>📍 معلومات التطبيق</h2>
+        <div class="info-box">
+            <h3>طفلي - My Baby</h3>
+            <p><strong>📱 التطبيق:</strong> تطبيق iOS لمتابعة نمو وتطور الأطفال</p>
+            <p><strong>🏢 الموقع:</strong> الرياض، المملكة العربية السعودية</p>
+            <p><strong>🌐 اللغات:</strong> العربية | English</p>
+            <p><strong>💻 المنصة:</strong> iOS 16.0 أو أحدث</p>
+        </div>
+
+        <h2>💡 كيف يمكننا مساعدتك؟</h2>
+        
+        <div class="info-box">
+            <h3>يمكنك التواصل معنا بخصوص:</h3>
+            <ul>
+                <li>الدعم الفني وحل المشاكل</li>
+                <li>الأسئلة حول استخدام التطبيق</li>
+                <li>الاستفسارات عن الاشتراكات والمدفوعات</li>
+                <li>طلبات الميزات الجديدة</li>
+                <li>الإبلاغ عن الأخطاء والمشاكل</li>
+                <li>اقتراحات لتحسين التطبيق</li>
+                <li>الشراكات والتعاون</li>
+                <li>أسئلة حول سياسة الخصوصية</li>
+            </ul>
+        </div>
+
+        <h2>❓ الأسئلة الشائعة</h2>
+
+        <div class="faq">
+            <h4>كيف يمكنني استرجاع بياناتي؟</h4>
+            <p>يمكنك تصدير بياناتك من إعدادات التطبيق → البيانات → تصدير البيانات. إذا كنت تواجه مشكلة، تواصل معنا عبر البريد الإلكتروني.</p>
+        </div>
+
+        <div class="faq">
+            <h4>كيف أقوم بإلغاء الاشتراك Premium؟</h4>
+            <p>يمكنك إلغاء الاشتراك من إعدادات → Apple ID → الاشتراكات → طفلي → إلغاء الاشتراك. أو راجع <a href="https://support.apple.com/ar-sa/HT202039" target="_blank">دليل Apple</a>.</p>
+        </div>
+
+        <div class="faq">
+            <h4>هل بياناتي آمنة؟</h4>
+            <p>نعم! جميع البيانات مُخزنة محلياً على جهازك ومُشفرة. راجع <a href="privacy-policy-ar.html">سياسة الخصوصية</a> لمزيد من التفاصيل.</p>
+        </div>
+
+        <div class="faq">
+            <h4>كيف أحدّث التطبيق؟</h4>
+            <p>افتح App Store → حسابك → التحديثات → طفلي → تحديث. أو فعّل التحديثات التلقائية من إعدادات الجهاز.</p>
+        </div>
+
+        <div class="faq">
+            <h4>التطبيق لا يعمل بشكل صحيح، ماذا أفعل؟</h4>
+            <p>جرّب: (1) إعادة تشغيل التطبيق (2) إعادة تشغيل الجهاز (3) التأكد من تحديث التطبيق لآخر إصدار. إذا استمرت المشكلة، راسلنا عبر البريد الإلكتروني مع وصف المشكلة.</p>
+        </div>
+
+        <h2>📨 نصائح للتواصل الفعّال</h2>
+        <div class="info-box">
+            <p>عند التواصل معنا، يُرجى تضمين:</p>
+            <ul>
+                <li>وصف واضح للمشكلة أو الاستفسار</li>
+                <li>إصدار التطبيق (موجود في الإعدادات)</li>
+                <li>نوع جهازك وإصدار iOS</li>
+                <li>لقطات شاشة إذا كانت المشكلة مرئية</li>
+                <li>خطوات إعادة المشكلة إن أمكن</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>💡 هذا يساعدنا في تقديم المساعدة بشكل أسرع وأفضل!</strong></p>
+        </div>
+
+        <h2>⏰ أوقات الرد</h2>
+        <div class="info-box">
+            <p>نسعى للرد على جميع الاستفسارات في أسرع وقت ممكن:</p>
+            <ul>
+                <li><strong>البريد الإلكتروني:</strong> عادةً خلال 24-48 ساعة</li>
+                <li><strong>وسائل التواصل الاجتماعي:</strong> خلال 1-2 يوم عمل</li>
+                <li><strong>الأولوية:</strong> المشاكل الحرجة والدعم الفني</li>
+            </ul>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #666;">
+                ⚠️ ملاحظة: نحن فريق صغير، نقدّر صبرك!
+            </p>
+        </div>
+
+        <h2>💝 شاركنا رأيك</h2>
+        <div class="highlight">
+            <p><strong>هل أعجبك التطبيق؟</strong></p>
+            <p style="margin: 15px 0;">نحب أن نسمع منك! رأيك يساعدنا في التحسين المستمر.</p>
+            <p><strong>قيّم التطبيق على App Store ⭐️⭐️⭐️⭐️⭐️</strong></p>
+            <p style="margin-top: 15px; font-size: 0.9em;">
+                أو شاركنا اقتراحاتك عبر البريد الإلكتروني
+            </p>
+        </div>
+
+        <h2>🤝 الشراكات والتعاون</h2>
+        <div class="info-box">
+            <p>نرحب بفرص التعاون مع:</p>
+            <ul>
+                <li>المؤسسات الصحية والطبية</li>
+                <li>العيادات ومراكز رعاية الأطفال</li>
+                <li>شركات منتجات الأطفال</li>
+                <li>المؤثرين في مجال الأمومة والطفولة</li>
+            </ul>
+            <p style="margin-top: 15px;">
+                للاستفسارات عن الشراكات: <a href="mailto:karbs19@gmail.com">karbs19@gmail.com</a>
+            </p>
+        </div>
+
+        <h2>📢 ابقَ على اطلاع</h2>
+        <div class="info-box">
+            <h3>تابعنا للحصول على:</h3>
+            <ul>
+                <li>أحدث الميزات والتحديثات</li>
+                <li>نصائح وإرشادات حول استخدام التطبيق</li>
+                <li>معلومات طبية مفيدة</li>
+                <li>عروض خاصة للمشتركين</li>
+                <li>مسابقات وجوائز</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <p style="font-size: 1.3em; color: #667eea; margin-bottom: 15px;">
+                <strong>شكراً لاستخدامك تطبيق طفلي!</strong>
+            </p>
+            <p>نحن هنا لنجعل رحلة الأبوة والأمومة أسهل وأجمل ❤️</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="back-link">← العودة للصفحة الرئيسية</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; padding-top: 30px; border-top: 2px solid #eee; color: #999;">
+            <p>© 2025 طفلي - My Baby. جميع الحقوق محفوظة.</p>
+            <p style="margin-top: 10px;">صُنع بحب ❤️ في الرياض</p>
+        </div>
+    </div>
+</body>
+</html>
